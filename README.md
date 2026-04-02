@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# blood-group-detection
-=======
 # Blood Group Detection Web Application
 
 A web-based blood group detection system that uses deep learning to analyze blood sample images and predict blood groups (A+, A-, B+, B-, AB+, AB-, O+, O-).
@@ -143,4 +140,4 @@ To customize the web interface, modify `templates/index.html` and `app.py`.
 ## License
 
 This project is for educational and research purposes.
->>>>>>> 462a368 (commit)
+
