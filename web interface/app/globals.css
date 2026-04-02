@@ -1,0 +1,123 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: hsl(0 0% 100%); /* Pure white */
+  --foreground: hsl(210 4% 25%); /* Dark gray #4b5563 */
+  --card: hsl(210 4% 98%); /* Light gray #f9fafb */
+  --card-foreground: hsl(210 4% 25%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(210 4% 25%);
+  --primary: hsl(190 95% 35%); /* Cyan #0891b2 */
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(25 95% 53%); /* Orange #f97316 */
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(210 4% 97%);
+  --muted-foreground: hsl(210 4% 25%);
+  --accent: hsl(25 95% 53%); /* Orange accent */
+  --accent-foreground: hsl(0 0% 100%);
+  --destructive: hsl(0 84% 60%); /* Red for errors */
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(210 4% 90%); /* Light border #e5e7eb */
+  --input: hsl(210 4% 98%);
+  --ring: hsl(190 95% 35% / 0.5); /* Cyan focus ring */
+  --chart-1: hsl(190 95% 45%); /* Medical blue */
+  --chart-2: hsl(25 95% 53%); /* Orange */
+  --chart-3: hsl(140 65% 45%); /* Green */
+  --chart-4: hsl(0 84% 60%); /* Red */
+  --chart-5: hsl(280 65% 55%); /* Purple */
+  --radius: 0.5rem;
+  --sidebar: hsl(0 0% 100%);
+  --sidebar-foreground: hsl(210 4% 25%);
+  --sidebar-primary: hsl(190 95% 35%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(210 4% 98%);
+  --sidebar-accent-foreground: hsl(210 4% 25%);
+  --sidebar-border: hsl(210 4% 90%);
+  --sidebar-ring: hsl(190 95% 35% / 0.5);
+}
+
+.dark {
+  --background: hsl(210 4% 12%);
+  --foreground: hsl(210 4% 95%);
+  --card: hsl(210 4% 15%);
+  --card-foreground: hsl(210 4% 95%);
+  --popover: hsl(210 4% 12%);
+  --popover-foreground: hsl(210 4% 95%);
+  --primary: hsl(190 95% 45%);
+  --primary-foreground: hsl(210 4% 12%);
+  --secondary: hsl(210 4% 25%);
+  --secondary-foreground: hsl(210 4% 95%);
+  --muted: hsl(210 4% 25%);
+  --muted-foreground: hsl(210 4% 70%);
+  --accent: hsl(210 4% 25%);
+  --accent-foreground: hsl(210 4% 95%);
+  --destructive: hsl(0 72% 51%);
+  --destructive-foreground: hsl(210 4% 95%);
+  --border: hsl(210 4% 25%);
+  --input: hsl(210 4% 25%);
+  --ring: hsl(210 4% 45%);
+  --chart-1: hsl(260 80% 65%);
+  --chart-2: hsl(160 70% 55%);
+  --chart-3: hsl(70 75% 60%);
+  --chart-4: hsl(300 85% 60%);
+  --chart-5: hsl(16 85% 65%);
+  --sidebar: hsl(210 4% 18%);
+  --sidebar-foreground: hsl(210 4% 95%);
+  --sidebar-primary: hsl(260 80% 65%);
+  --sidebar-primary-foreground: hsl(210 4% 95%);
+  --sidebar-accent: hsl(210 4% 25%);
+  --sidebar-accent-foreground: hsl(210 4% 95%);
+  --sidebar-border: hsl(210 4% 25%);
+  --sidebar-ring: hsl(210 4% 45%);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

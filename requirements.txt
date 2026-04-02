@@ -1,0 +1,10 @@
+Flask
+Flask-Cors
+
+numpy
+seaborn
+matplotlib
+tensorflow
+pandas
+scikit-learn
+Pillow
